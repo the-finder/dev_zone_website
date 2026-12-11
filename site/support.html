@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support &amp; Contact | dev_zone</title>
+<meta name="description" content="Get help with Num Slide: Puzzle or HidingBlock 3D. Read the FAQ or send a message to dev_zone.">
+<link rel="canonical" href="https://devzone-games.netlify.app/support">
+<meta name="theme-color" content="#1E1B4B">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site-nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="/"><i><b></b><b></b><b></b><b></b></i>dev_zone</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <ul id="menu">
+      <li><a href="/#games">Games</a></li>
+      <li><a href="/#about">About</a></li>
+      <li><a href="/support" aria-current="page">Support</a></li>
+      <li><a href="/privacy-policy">Privacy</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+<section class="dark">
+  <div class="wrap split">
+    <div>
+      <div class="kicker">Support</div>
+      <h1 class="sec-title">Need help? Got an idea?</h1>
+      <p class="lead">Bug reports, level ideas, privacy questions or just a kind word: send a message and I'll usually reply within 2–3 days.</p>
+      <form class="contact" id="contact" action="https://api.web3forms.com/submit" method="POST">
+        <!-- Web3Forms: messages are forwarded to the developer's inbox; the address is never shown on this page. -->
+        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+        <input type="hidden" name="subject" value="dev_zone website message">
+        <input type="hidden" name="from_name" value="dev_zone website">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+        <div class="row">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" placeholder="Your name" required>
+          <label for="f-email">Your email</label>
+          <input id="f-email" name="email" type="email" placeholder="Your email (for my reply)" required>
+        </div>
+        <label for="f-topic">Topic</label>
+        <select id="f-topic" name="topic">
+          <option>Num Slide: Puzzle</option>
+          <option>HidingBlock 3D</option>
+          <option>Privacy / data request</option>
+          <option>General / other</option>
+        </select>
+        <label for="f-msg">Message</label>
+        <textarea id="f-msg" name="message" rows="5" placeholder="How can I help? For bugs, please include your phone model and Android version." required></textarea>
+        <button class="btn btn-teal" type="submit">Send message</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <p style="font-size:13px;opacity:.7">Your name, email and message are used only to reply to you. See the <a href="/privacy-policy#website">Privacy Policy</a>.</p>
+      </form>
+    </div>
+    <div>
+      <div class="kicker">FAQ</div>
+      <h2 class="sec-title" style="font-size:30px">Common questions</h2>
+      <details open><summary>Are the games free?</summary><p>Yes. Both games are free to download and play. They are supported by ads.</p></details>
+      <details><summary>Do I need an account?</summary><p>No. There are no sign-ups or logins. Your progress is saved on your device.</p></details>
+      <details><summary>Which devices are supported?</summary><p>Num Slide: Puzzle needs Android 6.0 or newer. HidingBlock 3D needs Android 7.1 or newer.</p></details>
+      <details><summary>I lost my progress. Can you restore it?</summary><p>Progress is stored only on your phone, so I can't restore it from a server. Uninstalling the game or clearing its data removes saved progress.</p></details>
+      <details><summary>How can I delete my data?</summary><p>Uninstall the game (or clear its data in Android Settings → Apps) to delete everything stored on your device. To reset the advertising ID, go to Android Settings → Privacy → Ads. For anything else, choose "Privacy / data request" in the form. Full details are in the <a href="/privacy-policy#retention">Privacy Policy</a>.</p></details>
+      <details><summary>Are the games safe for kids?</summary><p>HidingBlock 3D is designed for all ages and is Teacher Approved on Google Play. There is no chat and no account, and ads use family-friendly settings. See <a href="/privacy-policy#children">Children's privacy</a>.</p></details>
+      <details><summary>I found a bug. What should I send?</summary><p>Your phone model, Android version, the game name and what happened. Screenshots help too (you can describe them in the message).</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© <span data-year>2026</span> dev_zone · Made in Nepal</div>
+    <nav aria-label="Footer">
+      <a href="/privacy-policy">Privacy Policy</a><a href="/terms-of-use">Terms of Use</a><a href="/support">Support</a>
+      <a href="https://play.google.com/store/apps/dev?id=6295150360345547256" target="_blank" rel="noopener">Google Play</a>
+    </nav>
+    <div class="tm">Google Play and the Google Play logo are trademarks of Google LLC.</div>
+  </div>
+</footer>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>

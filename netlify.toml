@@ -1,0 +1,5 @@
+# Plain static site: no build step. Netlify publishes the "site" folder as-is.
+# This file overrides the old React build settings in the Netlify dashboard.
+[build]
+  publish = "site"
+  command = "echo 'Static site - no build needed'"

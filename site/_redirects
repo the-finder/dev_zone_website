@@ -1,0 +1,11 @@
+# Clean URLs (keep these paths: they are registered in Google Play Console)
+/privacy-policy   /privacy-policy.html   200
+/terms-of-use     /terms-of-use.html     200
+/support          /support.html          200
+/num-slide        /num-slide.html        200
+/hidingblock-3d   /hidingblock-3d.html   200
+# Old / alternative paths
+/terms            /terms-of-use          301
+/privacy          /privacy-policy        301
+/about            /#about                301
+/contact          /support               301
