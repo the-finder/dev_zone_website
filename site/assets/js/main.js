@@ -1,5 +1,8 @@
 // dev_zone — shared scripts
 (function () {
+  // Umami custom event (no-op if analytics is blocked or not loaded)
+  var track = function (name, data) { try { if (window.umami) window.umami.track(name, data); } catch (e) {} };
+
   // Mobile menu
   var btn = document.querySelector('.menu-btn'), menu = document.getElementById('menu');
   if (btn && menu) btn.addEventListener('click', function () {
@@ -32,8 +35,10 @@
       var e = tiles.indexOf(0);
       if (nb(e).indexOf(i) < 0) return;
       tiles[e] = tiles[i]; tiles[i] = 0; moves++; movesEl.textContent = moves; render();
-      if (tiles.join() === '1,2,3,4,5,6,7,8,0')
-        hint.innerHTML = 'Solved in ' + moves + ' moves! 🎉 <a href="/num-slide/">Play the full game →</a>';
+      if (tiles.join() === '1,2,3,4,5,6,7,8,0') {
+        track('mini_puzzle_solved', { moves: moves });
+        hint.innerHTML = 'Solved in ' + moves + ' moves! 🎉 <a href="/num-slide">Play the full game →</a>';
+      }
     };
     shuffle(); render();
   }
@@ -52,7 +57,7 @@
     fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
       .then(function (r) { return r.json(); })
       .then(function (d) {
-        if (d.success) { form.reset(); status.className = 'form-status ok'; status.textContent = 'Thanks! Your message was sent. I usually reply within 2–3 days.'; }
+        if (d.success) { track('contact_sent', { topic: form.topic.value }); form.reset(); status.className = 'form-status ok'; status.textContent = 'Thanks! Your message was sent. I usually reply within 2–3 days.'; }
         else throw new Error(d.message);
       })
       .catch(function () { status.className = 'form-status err'; status.textContent = 'Sorry, something went wrong. Please try again later.'; })
